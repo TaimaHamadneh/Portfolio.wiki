@@ -1,2 +1,3 @@
-#Sample home page !
+# Sample home page !
+
 This is the Home_Page of my portfolio wiki !!

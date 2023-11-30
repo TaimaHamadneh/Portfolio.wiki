@@ -1,15 +1,21 @@
-# Main features of our project !
+# Platform Name: [EcoTrack: Environmental Monitoring and Reporting Platform]
 
-## - Data Collection
+** Objective: []
 
-## - User Profile 
+** Key Features: []
 
-## - Environmental Alerts
+*** - Data Collection
 
-## - Community Reporting
+*** - User Profile 
 
-## - Sustainability Score
+*** - Environmental Alerts
 
-## - Educational Resources 
+*** - Community Reporting
 
-## - Open Data Access
+*** - Sustainability Score
+
+*** - Educational Resources 
+
+*** - Open Data Access
+
+
